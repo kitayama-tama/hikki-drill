@@ -3,21 +3,21 @@
 window.DRILL_CONFIG = {
   version: '目次つきPDF印刷版 2026-11-29',
   videos: {
-    "2": "",  // SPI 入門編 第2回 割合・分数・％
-    "3": "",  // SPI 入門編 第3回 損益算
-    "4": "",  // SPI 入門編 第4回 仕事算
-    "5": "",  // SPI 入門編 第5回 表の読み取り
-    "6": "",  // SPI 入門編 第6回 推論
-    "7": "",  // SPI 入門編 第7回 場合の数
-    "8": "",  // SPI 入門編 第8回 確率
-    "9": "",  // SPI 入門編 第9回 集合
-    "10": "",  // SPI 入門編 第10回 速さ
-    "11": "",  // SPI 入門編 第11回 料金の割引・分割払い・代金の精算
-    "12": "",  // SPI 入門編 第12回 資料の読み取り・長文読み取り計算
-    "13": "",  // SPI 入門編 第13回 二語の関係
-    "14": "",  // SPI 入門編 第14回 熟語の成り立ち・語句の意味・同音異義語
-    "15": "",  // SPI 入門編 第15回 文の並べ替え
-    "16": "",  // SPI 入門編 第16回 空欄補充・長文読解
+    "2": "https://drive.google.com/file/d/18hwydhunvMWxLfNZ6I_tPCoUtXhRrqyB/view?usp=drivesdk",  // SPI 入門編 第2回 割合・分数・％
+    "3": "https://drive.google.com/file/d/1l5Lq91lImwUswyKohLf2kHvTsCe7FMzt/view?usp=drivesdk",  // SPI 入門編 第3回 損益算
+    "4": "https://drive.google.com/file/d/1lC-aQRnRf0o7t55LZWj26D8tMuYzsydQ/view?usp=drivesdk",  // SPI 入門編 第4回 仕事算
+    "5": "https://drive.google.com/file/d/1hLkau9RVyTTKTaBQK-sqtKtdL1ZxzF-l/view?usp=drivesdk",  // SPI 入門編 第5回 表の読み取り
+    "6": "https://drive.google.com/file/d/1oi_zcIRAx6agoVPVCkv-JWlZ7sOYo6BA/view?usp=drivesdk",  // SPI 入門編 第6回 推論
+    "7": "https://drive.google.com/file/d/1oc4bvBCYjgbWTyUuISLp12aLXM9MViNu/view?usp=drivesdk",  // SPI 入門編 第7回 場合の数
+    "8": "https://drive.google.com/file/d/1kog-B3V8W82vEnNWlLWogYAgV34aG51I/view?usp=drivesdk",  // SPI 入門編 第8回 確率
+    "9": "https://drive.google.com/file/d/1V2yBWAiUfInNFuaNEBQ1diegZXvmesqc/view?usp=drivesdk",  // SPI 入門編 第9回 集合
+    "10": "https://drive.google.com/file/d/1KOdTwgWYzOJEORzvpzxtB-hjMeqkLSTZ/view?usp=drivesdk",  // SPI 入門編 第10回 速さ
+    "11": "https://drive.google.com/file/d/1BbYfbCyt-a_nFPweZH7UJaLgyRzNpKnf/view?usp=drivesdk",  // SPI 入門編 第11回 料金の割引・分割払い・代金の精算
+    "12": "https://drive.google.com/file/d/14rhOrUllO7R_cCDXlc5txmMdn4vUbvQL/view?usp=drivesdk",  // SPI 入門編 第12回 資料の読み取り・長文読み取り計算
+    "13": "https://drive.google.com/file/d/1jlp0ZfYqfe_4VI8myvBsj_Vk7qIX2oYs/view?usp=drivesdk",  // SPI 入門編 第13回 二語の関係
+    "14": "https://drive.google.com/file/d/1KZBpg5NdqdB44QWyw_M_2ewS60uXH94G/view?usp=drivesdk",  // SPI 入門編 第14回 熟語の成り立ち・語句の意味・同音異義語
+    "15": "https://drive.google.com/file/d/1CEE18BHWe-CgcV3EmfmIJqURIkaRVqgb/view?usp=drivesdk",  // SPI 入門編 第15回 文の並べ替え
+    "16": "https://drive.google.com/file/d/1If6xekZNTcq53o7FaEtVa1Jb9sy42AGH/view?usp=drivesdk",  // SPI 入門編 第16回 空欄補充・長文読解
     "j2": "",  // SPI 実践レベル編 第2回 割合・分数・％
     "a2_2": "",  // SPI 実践レベル編 第2回 part2 比（比の分配・連比・比と式）
     "a2_3": "",  // SPI 実践レベル編 第2回 part3 整数の推測
@@ -41,7 +41,7 @@ window.DRILL_CONFIG = {
     "j_bangai": "",  // SPI 実践レベル編 番外編 長文読解（本番並みの長さ）
     "o_gengo": "",  // SPI 応用編 言語 応用問題編
     "o_higengo": "",  // SPI 応用編 非言語 応用問題編
-    "o_tsuuka": "",  // SPI 応用編 通過算 特別編
+    "o_tsuuka": "https://drive.google.com/file/d/1IcToEBuIb2iYij3ExskpvzuPCqzMDSmK/view?usp=drivesdk",  // SPI 応用編 通過算 特別編
     "tama1": "",  // 玉手箱 玉手箱① 四則逆算（基本）
     "tama2": "",  // 玉手箱 玉手箱② 四則逆算（実践）
     "tama3": "",  // 玉手箱 玉手箱③ 表の空欄推測
@@ -79,6 +79,26 @@ window.DRILL_CONFIG = {
     "scoa8": "",  // SCOA SCOA⑧ 英語
     "scoa9": "",  // SCOA SCOA⑨ 総合演習
   },
+  slides: {
+      "2": "https://drive.google.com/file/d/1s_0nikDIL0GtKxlUqqTU9dC7k2oKFt_N/view?usp=drivesdk",
+      "3": "https://drive.google.com/file/d/1mtX3BviCaju3aDsw6nCvNGephMqdR5dU/view?usp=drivesdk",
+      "4": "https://drive.google.com/file/d/1-ExlV-YBS0U0khujW4gZ0E4z82b5u0uo/view?usp=drivesdk",
+      "5": "https://drive.google.com/file/d/1jBb29uKt2cSvxvXar0_joCJTmSpx8BP6/view?usp=drivesdk",
+      "6": "https://drive.google.com/file/d/1ZgOhqICmweVHBUnFq_AqDWBCyTtu0XqF/view?usp=drivesdk",
+      "7": "https://drive.google.com/file/d/1EYQlvJbyM6r94zuIu4v51l4ZK1fIYbfx/view?usp=drivesdk",
+      "8": "https://drive.google.com/file/d/1p-U07KHrtKNMsZzpw-DroF6oAm1jAIvU/view?usp=drivesdk",
+      "9": "https://drive.google.com/file/d/1Uf2BAUR9juGnvVLbguIn5s-cGt2-Nwp1/view?usp=drivesdk",
+      "10": "https://drive.google.com/file/d/1YeDHNVDve1O5wHP0kbmBygqq6guaYDIl/view?usp=drivesdk",
+      "11": "https://drive.google.com/file/d/1bbU3khUNXQJur-qk2AyE4PaRf8I7YB5u/view?usp=drivesdk",
+      "12": "https://drive.google.com/file/d/1pZ2yXL_WIjlolv3T92r5wd9LOn3wFvpB/view?usp=drivesdk",
+      "13": "https://drive.google.com/file/d/1gzwFIYBoIzKKudDSaAX4gIOCveh827p3/view?usp=drivesdk",
+      "14": "https://drive.google.com/file/d/1Jo2LDbAgxehAwcJOx2OyNYx9GQw3R1cQ/view?usp=drivesdk",
+      "15": "https://drive.google.com/file/d/1J88_hNkw7GTxna0QZzsM78tNdjOK3soH/view?usp=drivesdk",
+      "16": "https://drive.google.com/file/d/1_KDz8a80zJucThnZMtokmJOIY2B_1gFe/view?usp=drivesdk",
+      "o_tsuuka": "https://drive.google.com/file/d/1mbRS2eqyach5_ubJII6PHTtmUYjLRDW3/view?usp=drivesdk"
+  },
+  // 入門編の「はじめに」（第0回・第1回）
+  intro: {spi: [{"t": "試験の概要と種類", "v": "https://drive.google.com/file/d/1KJL1omztfTeu8hKbxJJVFTPwRGGFYY1Y/view?usp=drivesdk", "s": "https://drive.google.com/file/d/1aeBnx0JA0_4hy7p3FHvlZrVLT67UBb2s/view?usp=drivesdk"}, {"t": "全体像と進め方", "v": "https://drive.google.com/file/d/1A3bJvFTmg0Mi_eumjWmrWrN8sOo9kVYR/view?usp=drivesdk", "s": "https://drive.google.com/file/d/1yGMBl4NJkILQ0wzjGJxGwRmiGRrj2z-U/view?usp=drivesdk"}]},
   // 力試しの1問あたりの制限秒数（各シリーズの「本番の目安」。SPIとGABは目安の資料がないため、公表されている標準的な値から設定）
   mockSec: {"2": 90, "3": 90, "4": 90, "5": 90, "6": 90, "7": 90, "8": 90, "9": 90, "10": 90, "11": 90, "12": 90, "13": 60, "14": 60, "15": 60, "16": 60, "j2": 90, "j3": 90, "j4": 90, "j5": 90, "j6": 90, "j7": 90, "j8": 90, "j9": 90, "j10": 90, "j11": 90, "j12": 90, "j13": 60, "j14": 60, "j15": 60, "j16": 60, "j_bangai": 120, "a2_2": 90, "a2_3": 90, "a6_2": 90, "a6_3": 90, "a6_4": 90, "o_higengo": 90, "o_tsuuka": 90, "o_gengo": 60, "tama1": 11, "tama2": 11, "tama3": 60, "tama4": 35, "tama5": 35, "tama6": 28, "tama7": 19, "tama8": 70, "tama9": 30, "cab1": 10, "cab2": 20, "cab3": 30, "cab4": 30, "cab5": 20, "gab1": 47, "gab2": 52, "gab3": 50, "tg6": 60, "tg7": 60, "tg8": 13, "tg9": 12, "tg10": 13, "scoa1": 45, "scoa2": 45, "scoa3": 60, "scoa4": 60, "scoa5": 15, "scoa6": 60, "scoa7": 15, "scoa8": 20, "scoa9": 30, "tg1": 120, "tg2": 120, "tg3": 120, "tg4": 120, "tg5": 120}
 };

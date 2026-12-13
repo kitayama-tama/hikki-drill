@@ -53,8 +53,9 @@ var EF={spi:'基本の計算・推論・言語。まずはここから',jissen:'
 var UI=[['勝敗','🏆'],['比の','⚖️'],['整数','🔢'],['通過','🚆'],['非言語','🧮'],['割合','％'],['損益','💴'],['仕事算','🛠️'],['表','📊'],['図表','📊'],['資料','📊'],['推論','🧠'],['論理','🧠'],['場合の数','🎲'],['確率','🎰'],['集合','⭕'],['速さ','🏃'],['料金','🏷️'],['二語','🔗'],['熟語','🈴'],['語句','📖'],['語彙','📖'],['並べ替え','🔀'],['空欄補充','✏️'],['長文','📄'],['読解','📄'],['趣旨','🎯'],['総合','🏁'],['四則','➕'],['暗算','⚡'],['法則','🔢'],['数列','🔢'],['命令','📋'],['暗号','🔐'],['図形','📐'],['パズル','🧩'],['数理','🧮'],['常識','🌏'],['英語','🔤'],['言語','💬']];
 function uicon(u){var t=Q.units[u].n+Q.units[u].t;for(var i=0;i<UI.length;i++)if(t.indexOf(UI[i][0])>=0)return UI[i][1];return '📝';}
 function examStat(e){var t={total:0,done:0,ok:0};e.units.forEach(function(u){var x=unitStat(u);t.total+=x.total;t.done+=x.done;t.ok+=x.ok;});return t;}
+function introCards(k){var it=((CFG.intro||{})[k])||[],h='';if(!it.length)return '';h+='<div class="card"><b>はじめに（動画・スライド）</b><br><span class="note">問題を解く前に、まず見ておくと全体がつかめます。</span>';it.forEach(function(x,i){h+='<div style="margin-top:8px"><b>第'+i+'回　'+esc(x.t)+'</b><br><a class="btn ghost" href="'+esc(x.v)+'" target="_blank" rel="noopener">▶ 動画</a> <a class="btn ghost" href="'+esc(x.s)+'" target="_blank" rel="noopener">📄 スライド</a></div>';});h+='</div>';if(isTeacher())h+='<a class="btn o" href="qr-spi.html" target="_blank" rel="noopener">📱 動画・スライドのQRコード表（入門編・印刷）</a>';return h;}
 function examPage(k){var e=examOf[k];theme(k);
-  var h='<a class="back" href="#/">← 試験の一覧へ</a><h1>'+EI[k]+' '+esc(e.name)+'</h1><div class="note">'+esc(EF[k])+'</div>'+(isTeacher()?'<a class="btn o" href="#/qrs/'+k+'">📱 この試験の全単元QRコード（一覧・印刷）</a>':'')+'<div class="panels u">';
+  var h='<a class="back" href="#/">← 試験の一覧へ</a><h1>'+EI[k]+' '+esc(e.name)+'</h1><div class="note">'+esc(EF[k])+'</div>'+(isTeacher()?'<a class="btn o" href="#/qrs/'+k+'">📱 この試験の全単元QRコード（一覧・印刷）</a>':'')+(k==='spi'?introCards(k):'')+'<div class="panels u">';
   e.units.forEach(function(u){var st=unitStat(u),m=Q.units[u];var tag=st.done===0?'未挑戦':(st.ok===st.total?'全問正解':st.ok+'/'+st.total+'正解');
     h+='<a class="panel" href="#/u/'+u+'" style="--pc:'+e.c+';--pg:'+e.g2+'"><div class="ic">'+uicon(u)+'</div><div class="pn">'+esc(m.n)+'</div><div class="pf">'+esc(m.t)+'</div><div class="pb"><i style="width:'+(st.total?Math.round(st.done*100/st.total):0)+'%"></i></div><div class="ps">'+st.total+'問・'+tag+'</div></a>';});
   h+='</div><a class="panel prt" href="#/print/'+k+'" style="--pc:'+e.c+';--pg:'+e.g2+'"><div class="ic">🖨️</div><div class="pn">印刷する</div><div class="pf">この問題集を紙で解く（問題編・解答解説編）</div></a>';app.innerHTML=h;}
@@ -84,6 +85,7 @@ function unitIntro(u){
   if(isTeacher()) h+='<a class="btn o" href="#/qr/'+u+'">📱 この単元のQRコード（印刷・投影）</a>';
   h+='<div class="card"><b>① 動画を見る</b><br>';
   h+=v?'<a class="btn ghost" href="'+esc(v)+'" target="_blank" rel="noopener">▶ この回の動画を見る</a>':'<span class="note">この回の動画は、準備中です。</span>';
+  var sd=(CFG.slides||{})[u];if(sd)h+='<a class="btn ghost" style="margin-top:8px" href="'+esc(sd)+'" target="_blank" rel="noopener">📄 この回のスライド（PDF）を開く</a>';
   h+='</div><div class="card"><b>② 自分で解く</b><br><span class="note">1問ごとに、正解・不正解と解説が出ます。</span></div>';
   h+='<a class="btn" href="#/start/'+u+'">問題を始める</a><a class="btn ghost" href="#/e/'+ex.k+'">回の一覧へ</a>';
   app.innerHTML=h;
