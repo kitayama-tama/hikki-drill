@@ -42,15 +42,15 @@ window.DRILL_CONFIG = {
     "o_gengo": "",  // SPI 応用編 言語 応用問題編
     "o_higengo": "",  // SPI 応用編 非言語 応用問題編
     "o_tsuuka": "https://drive.google.com/file/d/1IcToEBuIb2iYij3ExskpvzuPCqzMDSmK/view?usp=drivesdk",  // SPI 応用編 通過算 特別編
-    "tama1": "",  // 玉手箱 玉手箱① 四則逆算（基本）
-    "tama2": "",  // 玉手箱 玉手箱② 四則逆算（実践）
-    "tama3": "",  // 玉手箱 玉手箱③ 表の空欄推測
-    "tama4": "",  // 玉手箱 玉手箱④ 図表の読み取り（基本）
-    "tama5": "",  // 玉手箱 玉手箱⑤ 図表の読み取り（実践）
-    "tama6": "",  // 玉手箱 玉手箱⑥ 言語（論理的読解）
-    "tama7": "",  // 玉手箱 玉手箱⑦ 言語（趣旨判定）
-    "tama8": "",  // 玉手箱 玉手箱⑧ 言語（趣旨把握）
-    "tama9": "",  // 玉手箱 玉手箱⑨ 総合演習（本番に近い形）
+    "tama1": "https://drive.google.com/file/d/1kBW6TwZRNy1ojSnMY34A1sS7AfgTPoLc/view?usp=drivesdk",  // 玉手箱 玉手箱① 四則逆算（基本）
+    "tama2": "https://drive.google.com/file/d/1_A9bbD1aBOMPUX1gGqPdC0r8JAn07dn-/view?usp=drivesdk",  // 玉手箱 玉手箱② 四則逆算（実践）
+    "tama3": "https://drive.google.com/file/d/1v6q0_p1bNCTCtEyRxXdpXFzIo5ge58zF/view?usp=drivesdk",  // 玉手箱 玉手箱③ 表の空欄推測
+    "tama4": "https://drive.google.com/file/d/1MdQkIHB8kd4ykzObGrw1G86GdT6HpSU1/view?usp=drivesdk",  // 玉手箱 玉手箱④ 図表の読み取り（基本）
+    "tama5": "https://drive.google.com/file/d/1zOaiQRKoofjCLxSHZg9ZPmaXtaPrtibI/view?usp=drivesdk",  // 玉手箱 玉手箱⑤ 図表の読み取り（実践）
+    "tama6": "https://drive.google.com/file/d/157xFJZ5higRJB62b5MW6pFtzyEAzysrF/view?usp=drivesdk",  // 玉手箱 玉手箱⑥ 言語（論理的読解）
+    "tama7": "https://drive.google.com/file/d/12YCueAG7egePRap7Vt8VvQ3CThykTQHU/view?usp=drivesdk",  // 玉手箱 玉手箱⑦ 言語（趣旨判定）
+    "tama8": "https://drive.google.com/file/d/1nFEIl_iffWmm9zv-loBdHqeWrLKM0Jak/view?usp=drivesdk",  // 玉手箱 玉手箱⑧ 言語（趣旨把握）
+    "tama9": "https://drive.google.com/file/d/1J-GH2ZrmL9o4K8Gg3d41EbEDMiZwg-xc/view?usp=drivesdk",  // 玉手箱 玉手箱⑨ 総合演習（本番に近い形）
     "cab1": "",  // CAB・GAB CAB① 暗算
     "gab1": "",  // CAB・GAB GAB① 言語（論理的読解）
     "cab2": "",  // CAB・GAB CAB② 法則性
@@ -80,6 +80,15 @@ window.DRILL_CONFIG = {
     "scoa9": "",  // SCOA SCOA⑨ 総合演習
   },
   slides: {
+    "tama1": "https://drive.google.com/file/d/1PQWW9SEcTAtvDvBJUKrK4cmxU4aM_il_/view?usp=drivesdk",
+    "tama2": "https://drive.google.com/file/d/1gA07M6QWiGQPDHzaY6laeK-aMrqjeg6K/view?usp=drivesdk",
+    "tama3": "https://drive.google.com/file/d/186ZlrQHKFdDs_zQlquwnTBjYXkdN2bi5/view?usp=drivesdk",
+    "tama4": "https://drive.google.com/file/d/1dlnoeci4eR3olkvOn8ELtRk224jhj4NX/view?usp=drivesdk",
+    "tama5": "https://drive.google.com/file/d/1OXLtPboPl-3wJDXT4epzDgrcV3N0ZQIU/view?usp=drivesdk",
+    "tama6": "https://drive.google.com/file/d/1Wz8bMnX3QpgN_wOMpJao-W4lvG_2Uxw7/view?usp=drivesdk",
+    "tama7": "https://drive.google.com/file/d/1hrtodcdPFhrUznQR2QCl-aFacPPyB5w6/view?usp=drivesdk",
+    "tama8": "https://drive.google.com/file/d/1Y9xrPQMpYpljtc15_uoWDwCEYl0XCz4U/view?usp=drivesdk",
+    "tama9": "https://drive.google.com/file/d/1buz31LqgfwovwvxC7UEku_Xr0U0bar7x/view?usp=drivesdk",
     "j2": "https://drive.google.com/file/d/1u8pQXoDOu62m-IcqrbsQfbNtdFK9r4Cb/view?usp=drivesdk",
     "a2_2": "https://drive.google.com/file/d/1VPDd2eU8m68moOXmv48QYp6uVOokez5m/view?usp=drivesdk",
     "a2_3": "https://drive.google.com/file/d/1UlXpv8DUv5CKd-rNnS1otWxbbD6JVnIs/view?usp=drivesdk",
