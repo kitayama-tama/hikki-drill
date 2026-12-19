@@ -18,27 +18,27 @@ window.DRILL_CONFIG = {
     "14": "https://drive.google.com/file/d/1KZBpg5NdqdB44QWyw_M_2ewS60uXH94G/view?usp=drivesdk",  // SPI 入門編 第14回 熟語の成り立ち・語句の意味・同音異義語
     "15": "https://drive.google.com/file/d/1CEE18BHWe-CgcV3EmfmIJqURIkaRVqgb/view?usp=drivesdk",  // SPI 入門編 第15回 文の並べ替え
     "16": "https://drive.google.com/file/d/1If6xekZNTcq53o7FaEtVa1Jb9sy42AGH/view?usp=drivesdk",  // SPI 入門編 第16回 空欄補充・長文読解
-    "j2": "",  // SPI 実践レベル編 第2回 割合・分数・％
-    "a2_2": "",  // SPI 実践レベル編 第2回 part2 比（比の分配・連比・比と式）
-    "a2_3": "",  // SPI 実践レベル編 第2回 part3 整数の推測
-    "j3": "",  // SPI 実践レベル編 第3回 損益算
-    "j4": "",  // SPI 実践レベル編 第4回 仕事算
-    "j5": "",  // SPI 実践レベル編 第5回 表の読み取り
-    "j6": "",  // SPI 実践レベル編 第6回 推論
-    "a6_2": "",  // SPI 実践レベル編 第6回 part2 推論②（順序・位置関係）
-    "a6_3": "",  // SPI 実践レベル編 第6回 part3 推論③（対応表：誰が何）
-    "a6_4": "",  // SPI 実践レベル編 第6回 part4 推論④（勝敗・リーグ戦）
-    "j7": "",  // SPI 実践レベル編 第7回 場合の数
-    "j8": "",  // SPI 実践レベル編 第8回 確率
-    "j9": "",  // SPI 実践レベル編 第9回 集合
-    "j10": "",  // SPI 実践レベル編 第10回 速さ
-    "j11": "",  // SPI 実践レベル編 第11回 料金の割引・分割払い・代金の精算
-    "j12": "",  // SPI 実践レベル編 第12回 資料の読み取り・長文読み取り計算
-    "j13": "",  // SPI 実践レベル編 第13回 二語の関係
-    "j14": "",  // SPI 実践レベル編 第14回 熟語の成り立ち・語句の意味・同音異義語
-    "j15": "",  // SPI 実践レベル編 第15回 文の並べ替え
-    "j16": "",  // SPI 実践レベル編 第16回 空欄補充・長文読解
-    "j_bangai": "",  // SPI 実践レベル編 番外編 長文読解（本番並みの長さ）
+    "j2": "https://drive.google.com/file/d/1wAsBnuC63mNIBxhRJM_H09SgpKJ97u6W/view?usp=drivesdk",  // SPI 実践レベル編 第2回 割合・分数・％
+    "a2_2": "https://drive.google.com/file/d/1rwf45hcDZcCBjbwsaNZpeQWhhaWDmMEH/view?usp=drivesdk",  // SPI 実践レベル編 第2回 part2 比（比の分配・連比・比と式）
+    "a2_3": "https://drive.google.com/file/d/1sEfMZ0SDRIhfR6aDkapwJZPL_fR9cvNX/view?usp=drivesdk",  // SPI 実践レベル編 第2回 part3 整数の推測
+    "j3": "https://drive.google.com/file/d/1o95ofM4dtbqYoB6_--m9N6jtuLUcjIkI/view?usp=drivesdk",  // SPI 実践レベル編 第3回 損益算
+    "j4": "https://drive.google.com/file/d/1aUqcmSFJr2wx3VTkAa25V_C6r1i7JZ0F/view?usp=drivesdk",  // SPI 実践レベル編 第4回 仕事算
+    "j5": "https://drive.google.com/file/d/16h48tr68IubpZl2K0PcZyqi36C5Q8n-P/view?usp=drivesdk",  // SPI 実践レベル編 第5回 表の読み取り
+    "j6": "https://drive.google.com/file/d/18q_Hphjo7PZXLwlXz49SbtG3vbKMSgz2/view?usp=drivesdk",  // SPI 実践レベル編 第6回 推論
+    "a6_2": "https://drive.google.com/file/d/1wYS0C1OfGWKdYYcRBe7zIXhwez5Yqzx_/view?usp=drivesdk",  // SPI 実践レベル編 第6回 part2 推論②（順序・位置関係）
+    "a6_3": "https://drive.google.com/file/d/14BSfeX0hbXP45W7l7WEeWIcDgMKDjSAB/view?usp=drivesdk",  // SPI 実践レベル編 第6回 part3 推論③（対応表：誰が何）
+    "a6_4": "https://drive.google.com/file/d/1P_AYYpl5mFy9GqmRc-bMBzLQ0z95hDWY/view?usp=drivesdk",  // SPI 実践レベル編 第6回 part4 推論④（勝敗・リーグ戦）
+    "j7": "https://drive.google.com/file/d/1zixXii7YgUYs0DIEbx7wGc90vuJt2E87/view?usp=drivesdk",  // SPI 実践レベル編 第7回 場合の数
+    "j8": "https://drive.google.com/file/d/1hkSuvKoiWwjl-kRAzSfKH7urWof3qs4U/view?usp=drivesdk",  // SPI 実践レベル編 第8回 確率
+    "j9": "https://drive.google.com/file/d/1PufpX-seIHNlipsdIsElRYfnuxX085m5/view?usp=drivesdk",  // SPI 実践レベル編 第9回 集合
+    "j10": "https://drive.google.com/file/d/1NgKD0yt57aqcjnQKTkSbrQ6vYDxbiT4G/view?usp=drivesdk",  // SPI 実践レベル編 第10回 速さ
+    "j11": "https://drive.google.com/file/d/10D64edMqotbzVI8tHiXPIVMw-3aR0ZuZ/view?usp=drivesdk",  // SPI 実践レベル編 第11回 料金の割引・分割払い・代金の精算
+    "j12": "https://drive.google.com/file/d/15UaO6vR_KIBMqNC2goH2g51uFlzQyglk/view?usp=drivesdk",  // SPI 実践レベル編 第12回 資料の読み取り・長文読み取り計算
+    "j13": "https://drive.google.com/file/d/1coAJkmHdS5k56ZEripfGfJrF2wWEORwy/view?usp=drivesdk",  // SPI 実践レベル編 第13回 二語の関係
+    "j14": "https://drive.google.com/file/d/1V1nrSmjjRnbHA85dGrcSovFqNLBn2dRF/view?usp=drivesdk",  // SPI 実践レベル編 第14回 熟語の成り立ち・語句の意味・同音異義語
+    "j15": "https://drive.google.com/file/d/1uFdap88VU--1sA9sfd6z4iZpXackeSlO/view?usp=drivesdk",  // SPI 実践レベル編 第15回 文の並べ替え
+    "j16": "https://drive.google.com/file/d/1fLsw2DI9wVdujv-fM9ffHCPjGe99OCyk/view?usp=drivesdk",  // SPI 実践レベル編 第16回 空欄補充・長文読解
+    "j_bangai": "https://drive.google.com/file/d/1Q_rtt0KTR7bfA6U9zJxLBlnPqDv6Rmng/view?usp=drivesdk",  // SPI 実践レベル編 番外編 長文読解（本番並みの長さ）
     "o_gengo": "",  // SPI 応用編 言語 応用問題編
     "o_higengo": "",  // SPI 応用編 非言語 応用問題編
     "o_tsuuka": "https://drive.google.com/file/d/1IcToEBuIb2iYij3ExskpvzuPCqzMDSmK/view?usp=drivesdk",  // SPI 応用編 通過算 特別編
@@ -80,6 +80,27 @@ window.DRILL_CONFIG = {
     "scoa9": "",  // SCOA SCOA⑨ 総合演習
   },
   slides: {
+    "j2": "https://drive.google.com/file/d/1u8pQXoDOu62m-IcqrbsQfbNtdFK9r4Cb/view?usp=drivesdk",
+    "a2_2": "https://drive.google.com/file/d/1VPDd2eU8m68moOXmv48QYp6uVOokez5m/view?usp=drivesdk",
+    "a2_3": "https://drive.google.com/file/d/1UlXpv8DUv5CKd-rNnS1otWxbbD6JVnIs/view?usp=drivesdk",
+    "j3": "https://drive.google.com/file/d/1tVW4MjXizCM_DDAyyk87hcCIs5AXv2cb/view?usp=drivesdk",
+    "j4": "https://drive.google.com/file/d/17mbfM42wwsOnFU1uYS2jQWzAyaxlbeqk/view?usp=drivesdk",
+    "j5": "https://drive.google.com/file/d/1JvunyEpqtV6lIIaR-7KxuZwwvi-kNb67/view?usp=drivesdk",
+    "j6": "https://drive.google.com/file/d/1tLJI9ZIPWu5apu6jGpym8EFFv4KrPCWa/view?usp=drivesdk",
+    "a6_2": "https://drive.google.com/file/d/1FXuYy1ipd41tYS03FpmqdPR5mKUC7_cY/view?usp=drivesdk",
+    "a6_3": "https://drive.google.com/file/d/1DZbocMCDOrnc7TOEHyKjknNkB8zmxY5N/view?usp=drivesdk",
+    "a6_4": "https://drive.google.com/file/d/1h82ylqcqBjIuOUMN02QMT3Cf9zEZtJSg/view?usp=drivesdk",
+    "j7": "https://drive.google.com/file/d/1Qg1xArlQ54Aq1IYGjhRBXVwe9tloFO2e/view?usp=drivesdk",
+    "j8": "https://drive.google.com/file/d/1VBds7d-G6O-eA3okxj7WB_Roieyh_TxA/view?usp=drivesdk",
+    "j9": "https://drive.google.com/file/d/1N3so9haNnZcy-97U1C02LI_l6D6wUcWr/view?usp=drivesdk",
+    "j10": "https://drive.google.com/file/d/1JdonSjGi6yz8NGOkg3WQvM3fa-7zMn_d/view?usp=drivesdk",
+    "j11": "https://drive.google.com/file/d/1BdZWhdD2-5r39r79YZZ3W_Nh-dUxfWCS/view?usp=drivesdk",
+    "j12": "https://drive.google.com/file/d/1tMjVaKfpO5V12jN1wBRKPISq19Qup132/view?usp=drivesdk",
+    "j13": "https://drive.google.com/file/d/1h9Tpndji7I9wFm6WdLOEliwGkx9kXIMg/view?usp=drivesdk",
+    "j14": "https://drive.google.com/file/d/1kCesGsHuyGOvi3M1AGnZ1HUWgIqh_l0S/view?usp=drivesdk",
+    "j15": "https://drive.google.com/file/d/16AeyQ3q_3Rq4OUNevkkOFw78GyGcwutf/view?usp=drivesdk",
+    "j16": "https://drive.google.com/file/d/1V1zORCC013XX3atDHULRKUZGraCcFdU2/view?usp=drivesdk",
+    "j_bangai": "https://drive.google.com/file/d/1OfyduqAO3GeTtI-GITAdtCJ3vrQrn04s/view?usp=drivesdk",
       "2": "https://drive.google.com/file/d/1s_0nikDIL0GtKxlUqqTU9dC7k2oKFt_N/view?usp=drivesdk",
       "3": "https://drive.google.com/file/d/1mtX3BviCaju3aDsw6nCvNGephMqdR5dU/view?usp=drivesdk",
       "4": "https://drive.google.com/file/d/1-ExlV-YBS0U0khujW4gZ0E4z82b5u0uo/view?usp=drivesdk",
