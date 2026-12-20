@@ -72,15 +72,15 @@ window.DRILL_CONFIG = {
     "tg8": "https://drive.google.com/file/d/1T-fn56COFDpLZyR7bVq7A-PTqeQSSneu/view?usp=drivesdk",  // TG-WEB TG-WEB⑧ 新型 計数（四則逆算・図表）
     "tg9": "https://drive.google.com/file/d/1ON_MlnlfWo46eiQjDAn7eS2CnYZ3NtJi/view?usp=drivesdk",  // TG-WEB TG-WEB⑨ 新型 言語（語彙）
     "tg10": "https://drive.google.com/file/d/1q4FJ-KBfTJhqYoRpJoW1QoXJDUicwNc4/view?usp=drivesdk",  // TG-WEB TG-WEB⑩ 新型 総合演習
-    "scoa1": "",  // SCOA SCOA① 数理（計算・方程式・不等式・数列・魔方陣）
-    "scoa2": "",  // SCOA SCOA② 数理（割合・速さ・濃度・文章題）
-    "scoa3": "",  // SCOA SCOA③ 論理（推論）
-    "scoa4": "",  // SCOA SCOA④ 論理（場合の数・集合・サイコロ）
-    "scoa5": "",  // SCOA SCOA⑤ 言語（語彙）
-    "scoa6": "",  // SCOA SCOA⑥ 言語（読解・敬語）
-    "scoa7": "",  // SCOA SCOA⑦ 常識（理科・社会）
-    "scoa8": "",  // SCOA SCOA⑧ 英語
-    "scoa9": "",  // SCOA SCOA⑨ 総合演習
+    "scoa1": "https://drive.google.com/file/d/1n3o8uuYvm6ZPw986RPU6vQ5MRnHFQmLk/view?usp=drivesdk",  // SCOA SCOA① 数理（計算・方程式・不等式・数列・魔方陣）
+    "scoa2": "https://drive.google.com/file/d/1nbT_kcfGWXOa0qsZvRiLSQ4HtXAFhDar/view?usp=drivesdk",  // SCOA SCOA② 数理（割合・速さ・濃度・文章題）
+    "scoa3": "https://drive.google.com/file/d/1Do5ALorQjBYe4Q_1he42Eqw3ww7t_MCa/view?usp=drivesdk",  // SCOA SCOA③ 論理（推論）
+    "scoa4": "https://drive.google.com/file/d/1SyOPBFHEsjSUg5XH1n8q-FY5TQufTvp9/view?usp=drivesdk",  // SCOA SCOA④ 論理（場合の数・集合・サイコロ）
+    "scoa5": "https://drive.google.com/file/d/16HBLqxnL3O_BQH-gJr8boorL5-TOuEqw/view?usp=drivesdk",  // SCOA SCOA⑤ 言語（語彙）
+    "scoa6": "https://drive.google.com/file/d/1sFClzppINwDEco055jNeqVSIG_-CSU97/view?usp=drivesdk",  // SCOA SCOA⑥ 言語（読解・敬語）
+    "scoa7": "https://drive.google.com/file/d/1ngEgXhd-rA5ER19BfeVlpqb_CqdGa7O_/view?usp=drivesdk",  // SCOA SCOA⑦ 常識（理科・社会）
+    "scoa8": "https://drive.google.com/file/d/1PVNJgEqD55_znIa6csv6gSn-rLCjxNvX/view?usp=drivesdk",  // SCOA SCOA⑧ 英語
+    "scoa9": "https://drive.google.com/file/d/1aJdVVgtUvXgOMLyfYFUA4jFeO6vouQfy/view?usp=drivesdk",  // SCOA SCOA⑨ 総合演習
   },
   slides: {
     "cab1": "https://drive.google.com/file/d/1gDuSwpkn7ivIO4izCd7w-TludEeDz41G/view?usp=drivesdk",
@@ -149,7 +149,16 @@ window.DRILL_CONFIG = {
     "tg7": "https://drive.google.com/file/d/1oiCypCLoWLP79kHT3agDAEhv56oy3jy7/view?usp=drivesdk",
     "tg8": "https://drive.google.com/file/d/1vCLkTgGV8qvmI7XZBxa6mf_p9-TPcWXb/view?usp=drivesdk",
     "tg9": "https://drive.google.com/file/d/1s3_qLG-b6yfz43r3I0-wCB0T_g-G8P1b/view?usp=drivesdk",
-    "tg10": "https://drive.google.com/file/d/1-ZTKx2m5G2lFWJaBj0jh-Um5gfCn8d5S/view?usp=drivesdk"
+    "tg10": "https://drive.google.com/file/d/1-ZTKx2m5G2lFWJaBj0jh-Um5gfCn8d5S/view?usp=drivesdk",
+    "scoa1": "https://drive.google.com/file/d/1LD5P_F9hr5bTKJBZNeuEyEyXpTsMNahD/view?usp=drivesdk",
+    "scoa2": "https://drive.google.com/file/d/1iuJJexlS7agHGA-O1PIKhwjDQta6wsP3/view?usp=drivesdk",
+    "scoa3": "https://drive.google.com/file/d/1AfPrS3bjQwpf-9UE1acchZYVtMiBUaUp/view?usp=drivesdk",
+    "scoa4": "https://drive.google.com/file/d/1aA3oRe_bsLqw0L2yivJN83v9dkVAoZx-/view?usp=drivesdk",
+    "scoa5": "https://drive.google.com/file/d/1ctBvKVMG8tAKIBdmfb4L91uUwvNV7QKB/view?usp=drivesdk",
+    "scoa6": "https://drive.google.com/file/d/1HEIin9ElM0GjkjW96U19DAau2K3e0dDi/view?usp=drivesdk",
+    "scoa7": "https://drive.google.com/file/d/1bJzc_eqm7TpRtRLS8SLtqu1e5TO2eQoi/view?usp=drivesdk",
+    "scoa8": "https://drive.google.com/file/d/1w-L3dvqjidj3XnGr94HhSosjzPTNBu8y/view?usp=drivesdk",
+    "scoa9": "https://drive.google.com/file/d/1u2ikQi08oebJJd0olfIdmPBE0mh4mJwu/view?usp=drivesdk"
   },
   // 入門編の「はじめに」（第0回・第1回）
   intro: {spi: [{"t": "試験の概要と種類", "v": "https://drive.google.com/file/d/1KJL1omztfTeu8hKbxJJVFTPwRGGFYY1Y/view?usp=drivesdk", "s": "https://drive.google.com/file/d/1aeBnx0JA0_4hy7p3FHvlZrVLT67UBb2s/view?usp=drivesdk"}, {"t": "全体像と進め方", "v": "https://drive.google.com/file/d/1A3bJvFTmg0Mi_eumjWmrWrN8sOo9kVYR/view?usp=drivesdk", "s": "https://drive.google.com/file/d/1yGMBl4NJkILQ0wzjGJxGwRmiGRrj2z-U/view?usp=drivesdk"}]},
