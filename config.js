@@ -51,14 +51,17 @@ window.DRILL_CONFIG = {
     "tama7": "https://drive.google.com/file/d/12YCueAG7egePRap7Vt8VvQ3CThykTQHU/view?usp=drivesdk",  // 玉手箱 玉手箱⑦ 言語（趣旨判定）
     "tama8": "https://drive.google.com/file/d/1nFEIl_iffWmm9zv-loBdHqeWrLKM0Jak/view?usp=drivesdk",  // 玉手箱 玉手箱⑧ 言語（趣旨把握）
     "tama9": "https://drive.google.com/file/d/1J-GH2ZrmL9o4K8Gg3d41EbEDMiZwg-xc/view?usp=drivesdk",  // 玉手箱 玉手箱⑨ 総合演習（本番に近い形）
-    "cab1": "",  // CAB・GAB CAB① 暗算
-    "gab1": "",  // CAB・GAB GAB① 言語（論理的読解）
-    "cab2": "",  // CAB・GAB CAB② 法則性
-    "gab2": "",  // CAB・GAB GAB② 計数（図表の読み取り）
-    "cab3": "",  // CAB・GAB CAB③ 命令表
-    "gab3": "",  // CAB・GAB GAB③ 計数の応用と、言語の紛らわしい例
-    "cab4": "",  // CAB・GAB CAB④ 暗号
-    "cab5": "",  // CAB・GAB CAB⑤ 総合演習（時間配分）
+    "cab1": "https://drive.google.com/file/d/1T895t7r9yRGTDLVy8ot2iagwh0SkFz_A/view?usp=drivesdk",  // CAB・GAB CAB① 暗算
+    "gab1": "https://drive.google.com/file/d/122B-l7cS4opnsgN98R5TFVyYokJJocLF/view?usp=drivesdk",  // CAB・GAB GAB① 言語（論理的読解）
+    "cab2": "https://drive.google.com/file/d/1OiyYZRYSVCl6kDAbVb3QBy6HTzMepM4F/view?usp=drivesdk",  // CAB・GAB CAB② 法則性
+    "gab2": "https://drive.google.com/file/d/1C7MCs8Q9Yv9KaC0kwEUqCkOkAjDVwBmP/view?usp=drivesdk",  // CAB・GAB GAB② 計数（図表の読み取り）
+    "cab3": "https://drive.google.com/file/d/1hBn2Tqvnj30jrxmd-3eTXKZGCa_pruUj/view?usp=drivesdk",  // CAB・GAB CAB③ 命令表
+    "gab3": "https://drive.google.com/file/d/1EVPZg5FfUAT09O8hpq5JZOFLprIN1Quf/view?usp=drivesdk",  // CAB・GAB GAB③ 計数の応用と、言語の紛らわしい例
+    "cab4": "https://drive.google.com/file/d/1vPiQtLa0EInshayJgew7kh2Be7-bFPCG/view?usp=drivesdk",  // CAB・GAB CAB④ 暗号
+    "cab5": "https://drive.google.com/file/d/1s9MgQBqOJVmdDJlu2p_qU91T7bE9ZvXM/view?usp=drivesdk",  // CAB・GAB CAB⑤ 総合演習（時間配分）
+    "gab4": "https://drive.google.com/file/d/1x76hnpBZqEYo9v5TGWv9JwajSJ953X1X/view?usp=drivesdk",  // CAB・GAB GAB実践① 言語（長文・論理的読解）
+    "gab5": "https://drive.google.com/file/d/1712BE-pUaz5a3jQ08WIN4KtRzhN5KSvH/view?usp=drivesdk",  // CAB・GAB GAB実践② 計数（複雑な図表の読み取り）
+    "gab6": "https://drive.google.com/file/d/1JUDBqUKPvOItvIgiatKRfo9Dv5cBf_4p/view?usp=drivesdk",  // CAB・GAB GAB実践③ 計数の応用と、言語の紛らわしい例
     "tg1": "",  // TG-WEB TG-WEB① 従来型 計数（数列）
     "tg2": "",  // TG-WEB TG-WEB② 従来型 計数（暗号）
     "tg3": "",  // TG-WEB TG-WEB③ 従来型 計数（図形）
@@ -80,6 +83,17 @@ window.DRILL_CONFIG = {
     "scoa9": "",  // SCOA SCOA⑨ 総合演習
   },
   slides: {
+    "cab1": "https://drive.google.com/file/d/1gDuSwpkn7ivIO4izCd7w-TludEeDz41G/view?usp=drivesdk",
+    "gab1": "https://drive.google.com/file/d/1L05bzCy8exe8QHKsEMmCLuTv7HuKUUWQ/view?usp=drivesdk",
+    "cab2": "https://drive.google.com/file/d/1VDnh6Kl8axJ9VlsP1Rds80w76HPASq4i/view?usp=drivesdk",
+    "gab2": "https://drive.google.com/file/d/1Ks8BbFGIQjl0AcNlVT6LWpNDUv_FDfn1/view?usp=drivesdk",
+    "cab3": "https://drive.google.com/file/d/1ZLeScb0FBTezGmKVXoXrK016JVJlgENU/view?usp=drivesdk",
+    "gab3": "https://drive.google.com/file/d/1UxQRrpoo8St3n1_XQ3tJ60Y_i4MWZ_Zf/view?usp=drivesdk",
+    "cab4": "https://drive.google.com/file/d/1WXbRl0_s4VgBd8e5qPZ3Myill-Ss6Dg0/view?usp=drivesdk",
+    "cab5": "https://drive.google.com/file/d/114UdqJbwxviBFw2eGmn9hNXlEplTaMIe/view?usp=drivesdk",
+    "gab4": "https://drive.google.com/file/d/1xHtVyeP1BERfiBWLiTJkXF8yn3SXuO9f/view?usp=drivesdk",
+    "gab5": "https://drive.google.com/file/d/1-STrDeFAO53T_NoOJqIdsG9sd4Clp9IZ/view?usp=drivesdk",
+    "gab6": "https://drive.google.com/file/d/155crdxXq69wRSA0aJ840Hn2Li15kmnEP/view?usp=drivesdk",
     "tama1": "https://drive.google.com/file/d/1PQWW9SEcTAtvDvBJUKrK4cmxU4aM_il_/view?usp=drivesdk",
     "tama2": "https://drive.google.com/file/d/1gA07M6QWiGQPDHzaY6laeK-aMrqjeg6K/view?usp=drivesdk",
     "tama3": "https://drive.google.com/file/d/186ZlrQHKFdDs_zQlquwnTBjYXkdN2bi5/view?usp=drivesdk",
@@ -130,5 +144,5 @@ window.DRILL_CONFIG = {
   // 入門編の「はじめに」（第0回・第1回）
   intro: {spi: [{"t": "試験の概要と種類", "v": "https://drive.google.com/file/d/1KJL1omztfTeu8hKbxJJVFTPwRGGFYY1Y/view?usp=drivesdk", "s": "https://drive.google.com/file/d/1aeBnx0JA0_4hy7p3FHvlZrVLT67UBb2s/view?usp=drivesdk"}, {"t": "全体像と進め方", "v": "https://drive.google.com/file/d/1A3bJvFTmg0Mi_eumjWmrWrN8sOo9kVYR/view?usp=drivesdk", "s": "https://drive.google.com/file/d/1yGMBl4NJkILQ0wzjGJxGwRmiGRrj2z-U/view?usp=drivesdk"}]},
   // 力試しの1問あたりの制限秒数（各シリーズの「本番の目安」。SPIとGABは目安の資料がないため、公表されている標準的な値から設定）
-  mockSec: {"2": 90, "3": 90, "4": 90, "5": 90, "6": 90, "7": 90, "8": 90, "9": 90, "10": 90, "11": 90, "12": 90, "13": 60, "14": 60, "15": 60, "16": 60, "j2": 90, "j3": 90, "j4": 90, "j5": 90, "j6": 90, "j7": 90, "j8": 90, "j9": 90, "j10": 90, "j11": 90, "j12": 90, "j13": 60, "j14": 60, "j15": 60, "j16": 60, "j_bangai": 120, "a2_2": 90, "a2_3": 90, "a6_2": 90, "a6_3": 90, "a6_4": 90, "o_higengo": 90, "o_tsuuka": 90, "o_gengo": 60, "tama1": 11, "tama2": 11, "tama3": 60, "tama4": 35, "tama5": 35, "tama6": 28, "tama7": 19, "tama8": 70, "tama9": 30, "cab1": 10, "cab2": 20, "cab3": 30, "cab4": 30, "cab5": 20, "gab1": 47, "gab2": 52, "gab3": 50, "tg6": 60, "tg7": 60, "tg8": 13, "tg9": 12, "tg10": 13, "scoa1": 45, "scoa2": 45, "scoa3": 60, "scoa4": 60, "scoa5": 15, "scoa6": 60, "scoa7": 15, "scoa8": 20, "scoa9": 30, "tg1": 120, "tg2": 120, "tg3": 120, "tg4": 120, "tg5": 120}
+  mockSec: {"2": 90, "3": 90, "4": 90, "5": 90, "6": 90, "7": 90, "8": 90, "9": 90, "10": 90, "11": 90, "12": 90, "13": 60, "14": 60, "15": 60, "16": 60, "j2": 90, "j3": 90, "j4": 90, "j5": 90, "j6": 90, "j7": 90, "j8": 90, "j9": 90, "j10": 90, "j11": 90, "j12": 90, "j13": 60, "j14": 60, "j15": 60, "j16": 60, "j_bangai": 120, "a2_2": 90, "a2_3": 90, "a6_2": 90, "a6_3": 90, "a6_4": 90, "o_higengo": 90, "o_tsuuka": 90, "o_gengo": 60, "tama1": 11, "tama2": 11, "tama3": 60, "tama4": 35, "tama5": 35, "tama6": 28, "tama7": 19, "tama8": 70, "tama9": 30, "cab1": 10, "cab2": 20, "cab3": 30, "cab4": 30, "cab5": 20, "gab1": 47, "gab2": 52, "gab3": 50, "gab4": 47, "gab5": 52, "gab6": 50, "tg6": 60, "tg7": 60, "tg8": 13, "tg9": 12, "tg10": 13, "scoa1": 45, "scoa2": 45, "scoa3": 60, "scoa4": 60, "scoa5": 15, "scoa6": 60, "scoa7": 15, "scoa8": 20, "scoa9": 30, "tg1": 120, "tg2": 120, "tg3": 120, "tg4": 120, "tg5": 120}
 };
