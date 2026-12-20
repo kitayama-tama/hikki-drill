@@ -62,16 +62,16 @@ window.DRILL_CONFIG = {
     "gab4": "https://drive.google.com/file/d/1x76hnpBZqEYo9v5TGWv9JwajSJ953X1X/view?usp=drivesdk",  // CAB・GAB GAB実践① 言語（長文・論理的読解）
     "gab5": "https://drive.google.com/file/d/1712BE-pUaz5a3jQ08WIN4KtRzhN5KSvH/view?usp=drivesdk",  // CAB・GAB GAB実践② 計数（複雑な図表の読み取り）
     "gab6": "https://drive.google.com/file/d/1JUDBqUKPvOItvIgiatKRfo9Dv5cBf_4p/view?usp=drivesdk",  // CAB・GAB GAB実践③ 計数の応用と、言語の紛らわしい例
-    "tg1": "",  // TG-WEB TG-WEB① 従来型 計数（数列）
-    "tg2": "",  // TG-WEB TG-WEB② 従来型 計数（暗号）
-    "tg3": "",  // TG-WEB TG-WEB③ 従来型 計数（図形）
-    "tg4": "",  // TG-WEB TG-WEB④ 従来型 計数（場合の数・確率・パズル）
-    "tg5": "",  // TG-WEB TG-WEB⑤ 従来型 計数（総合演習）
-    "tg6": "",  // TG-WEB TG-WEB⑥ 従来型 言語（長文読解）
-    "tg7": "",  // TG-WEB TG-WEB⑦ 従来型 言語（空欄補充・並べ替え・語句）
-    "tg8": "",  // TG-WEB TG-WEB⑧ 新型 計数（四則逆算・図表）
-    "tg9": "",  // TG-WEB TG-WEB⑨ 新型 言語（語彙）
-    "tg10": "",  // TG-WEB TG-WEB⑩ 新型 総合演習
+    "tg1": "https://drive.google.com/file/d/1TTS7uOVMkyp2xTmfr4w_42WqunFs9rqM/view?usp=drivesdk",  // TG-WEB TG-WEB① 従来型 計数（数列）
+    "tg2": "https://drive.google.com/file/d/1CfzcNFoTPOCwtiqIXAmX7P_5zh-ZCvx0/view?usp=drivesdk",  // TG-WEB TG-WEB② 従来型 計数（暗号）
+    "tg3": "https://drive.google.com/file/d/1T9EZBmUP6-_ZDGLDcdqdMrC6oUfSr5t_/view?usp=drivesdk",  // TG-WEB TG-WEB③ 従来型 計数（図形）
+    "tg4": "https://drive.google.com/file/d/1yhuY2kF-yJGMvoWLDVsAMrv5dGrTeJWq/view?usp=drivesdk",  // TG-WEB TG-WEB④ 従来型 計数（場合の数・確率・パズル）
+    "tg5": "https://drive.google.com/file/d/1pJnF-Q2Z5bko-S4lp7-KIMVGxWGZp7RR/view?usp=drivesdk",  // TG-WEB TG-WEB⑤ 従来型 計数（総合演習）
+    "tg6": "https://drive.google.com/file/d/1deoEC4Lcr98as_8Sn0hhKAN4NsL7NfkP/view?usp=drivesdk",  // TG-WEB TG-WEB⑥ 従来型 言語（長文読解）
+    "tg7": "https://drive.google.com/file/d/10PVygSqDg2UjiSlAjTds8hQo1Iu-1zZd/view?usp=drivesdk",  // TG-WEB TG-WEB⑦ 従来型 言語（空欄補充・並べ替え・語句）
+    "tg8": "https://drive.google.com/file/d/1T-fn56COFDpLZyR7bVq7A-PTqeQSSneu/view?usp=drivesdk",  // TG-WEB TG-WEB⑧ 新型 計数（四則逆算・図表）
+    "tg9": "https://drive.google.com/file/d/1ON_MlnlfWo46eiQjDAn7eS2CnYZ3NtJi/view?usp=drivesdk",  // TG-WEB TG-WEB⑨ 新型 言語（語彙）
+    "tg10": "https://drive.google.com/file/d/1q4FJ-KBfTJhqYoRpJoW1QoXJDUicwNc4/view?usp=drivesdk",  // TG-WEB TG-WEB⑩ 新型 総合演習
     "scoa1": "",  // SCOA SCOA① 数理（計算・方程式・不等式・数列・魔方陣）
     "scoa2": "",  // SCOA SCOA② 数理（割合・速さ・濃度・文章題）
     "scoa3": "",  // SCOA SCOA③ 論理（推論）
@@ -139,7 +139,17 @@ window.DRILL_CONFIG = {
       "14": "https://drive.google.com/file/d/1Jo2LDbAgxehAwcJOx2OyNYx9GQw3R1cQ/view?usp=drivesdk",
       "15": "https://drive.google.com/file/d/1J88_hNkw7GTxna0QZzsM78tNdjOK3soH/view?usp=drivesdk",
       "16": "https://drive.google.com/file/d/1_KDz8a80zJucThnZMtokmJOIY2B_1gFe/view?usp=drivesdk",
-      "o_tsuuka": "https://drive.google.com/file/d/1mbRS2eqyach5_ubJII6PHTtmUYjLRDW3/view?usp=drivesdk"
+      "o_tsuuka": "https://drive.google.com/file/d/1mbRS2eqyach5_ubJII6PHTtmUYjLRDW3/view?usp=drivesdk",
+    "tg1": "https://drive.google.com/file/d/1itTcUsCKLQjSXmL34nTajMRzrDrwl-Ma/view?usp=drivesdk",
+    "tg2": "https://drive.google.com/file/d/1sficKYCAdodRoh_Ugy4kYmteQlV8JLmJ/view?usp=drivesdk",
+    "tg3": "https://drive.google.com/file/d/1AmZ16JDjpmKV-MXFpUvpSDc1WDGgxIc4/view?usp=drivesdk",
+    "tg4": "https://drive.google.com/file/d/14z9_ouTMFIucTfHIQr_yP_9q8xTeGKHN/view?usp=drivesdk",
+    "tg5": "https://drive.google.com/file/d/11FeF5QXzjroN4DTDRV3rI2Cesdz6j8Tw/view?usp=drivesdk",
+    "tg6": "https://drive.google.com/file/d/1AZA0oREyfKmRcQJQVExG0vR_c2GsQItI/view?usp=drivesdk",
+    "tg7": "https://drive.google.com/file/d/1oiCypCLoWLP79kHT3agDAEhv56oy3jy7/view?usp=drivesdk",
+    "tg8": "https://drive.google.com/file/d/1vCLkTgGV8qvmI7XZBxa6mf_p9-TPcWXb/view?usp=drivesdk",
+    "tg9": "https://drive.google.com/file/d/1s3_qLG-b6yfz43r3I0-wCB0T_g-G8P1b/view?usp=drivesdk",
+    "tg10": "https://drive.google.com/file/d/1-ZTKx2m5G2lFWJaBj0jh-Um5gfCn8d5S/view?usp=drivesdk"
   },
   // 入門編の「はじめに」（第0回・第1回）
   intro: {spi: [{"t": "試験の概要と種類", "v": "https://drive.google.com/file/d/1KJL1omztfTeu8hKbxJJVFTPwRGGFYY1Y/view?usp=drivesdk", "s": "https://drive.google.com/file/d/1aeBnx0JA0_4hy7p3FHvlZrVLT67UBb2s/view?usp=drivesdk"}, {"t": "全体像と進め方", "v": "https://drive.google.com/file/d/1A3bJvFTmg0Mi_eumjWmrWrN8sOo9kVYR/view?usp=drivesdk", "s": "https://drive.google.com/file/d/1yGMBl4NJkILQ0wzjGJxGwRmiGRrj2z-U/view?usp=drivesdk"}]},
