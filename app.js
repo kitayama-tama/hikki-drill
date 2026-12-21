@@ -29,6 +29,7 @@ function route(){
   clearT();
   var h=location.hash.replace(/^#\/?/,'').split('/');
   window.scrollTo(0,0);
+  if(h[0]==='short') return shortPage(h[1]);
   if(h[0]==='mock') return mockHome();
   if(h[0]==='mockrun'&&session&&session.mode==='mock'&&!session.done) return mockQ();
   if(h[0]==='mockresult'&&session&&session.mode==='mock'&&session.done) return mockResult();
@@ -67,6 +68,7 @@ function home(){
   var h='<h1>筆記ドリル</h1><div class="note">動画で見た問題を、自分で解いてみよう。試験ごとに色が違います。（'+esc(CFG.version||'')+'）</div>';
   h+='<div class="stats"><div class="card"><b>'+done+'/'+tot+'</b><span>解いた問題</span></div><div class="card"><b>'+(done?Math.round(ok*100/done)+'%':'－')+'</b><span>今の正解率</span></div><div class="card"><b>'+w+'</b><span>間違えた問題</span></div></div>';
   if(w) h+='<a class="btn o" href="#/wrong">間違えた問題だけ、やり直す（'+w+'問）</a>';
+  h+='<a class="mockbtn" href="#/short" style="background:linear-gradient(135deg,#2a9d8f,#1b6f66)"><span class="ic">⚡</span><span><b>短期集中コース</b><br><small>苦手でも大丈夫。1週間・2週間の日割り</small></span></a>';
   h+='<a class="mockbtn" href="#/mock"><span class="ic">⏱</span><span><b>力試し（模擬試験）</b><br><small>本番の制限時間で、ランダムに出題</small></span></a>';
   h+='<h2>試験をえらぶ</h2><div class="panels">';
   Q.exams.forEach(function(e){var t=examStat(e);
@@ -78,6 +80,34 @@ function home(){
   h+='<button class="btn gray" id="reset" style="margin-top:18px;font-size:14px;padding:10px">成績をリセットする</button>';
   app.innerHTML=h;
   document.getElementById('reset').onclick=function(){if(confirm('今までの成績を、すべて消します。よろしいですか？')){save({r:{}});home();}};
+}
+function shortPage(w){
+  theme('spi');
+  var SHORT_DATA={"1w": {"n": "1週間コース", "d": "毎日30分。割合・図表・推論を中心に、最低限の土台を作ります。", "days": [{"t": "割合と損益", "u": ["2", "3"], "p": "割合は、すべての計算の土台です。式を書いてから解きます。"}, {"t": "料金・割引", "u": ["11"], "p": "割引・分割払いは、「もとの値段を1」と置くと楽になります。"}, {"t": "図表の読み取り", "u": ["5", "12"], "p": "どの数字を拾うかを、先に決めます。"}, {"t": "推論", "u": ["6"], "p": "条件を、表や図に書き出します。頭の中だけで解かない。"}, {"t": "言語（語彙・長文）", "u": ["13", "14", "16"], "p": "語彙は暗記で点になります。長文は、設問を先に読みます。"}, {"t": "計算スピード", "u": ["tama1", "tama2"], "p": "計算は、速さが勝負です。時間を測って解きます。"}, {"t": "模擬・時間配分", "u": ["wrong", "mock"], "p": "間違えた問題をやり直し、最後に力試しで時間配分をつかみます。"}]}, "2w": {"n": "2週間コース", "d": "毎日30分。復習日つき。場合の数・速さ・数列・長文も入ります。", "days": [{"t": "割合", "u": ["2"], "p": "割合は、すべての計算の土台です。"}, {"t": "損益", "u": ["3"], "p": "原価・定価・売価の順に、式を書きます。"}, {"t": "料金・割引", "u": ["11"], "p": "もとの値段を1と置きます。"}, {"t": "計算スピード①", "u": ["tama1"], "p": "時間を測って解きます。"}, {"t": "表の読み取り", "u": ["5"], "p": "どの数字を拾うかを、先に決めます。"}, {"t": "資料の読み取り", "u": ["12"], "p": "設問を先に読んでから、資料を見ます。"}, {"t": "復習日", "u": ["wrong"], "p": "今週間違えた問題だけを、やり直します。"}, {"t": "推論", "u": ["6"], "p": "条件を、表や図に書き出します。"}, {"t": "計算スピード②", "u": ["tama2"], "p": "1問ごとの時間を意識します。"}, {"t": "語彙", "u": ["13", "14"], "p": "暗記で点になります。すき間時間にも。"}, {"t": "長文", "u": ["16", "gab1"], "p": "設問を先に読みます。GAB形式は、本文に書いてあるかで決めます。"}, {"t": "場合の数・速さ", "u": ["7", "10"], "p": "式の立て方の型を覚えます。"}, {"t": "数列＋復習", "u": ["tg1", "wrong"], "p": "規則を見つける練習です。そのあと、間違いをやり直します。"}, {"t": "総合模擬", "u": ["mock"], "p": "本番と同じ時間で、力試しをします。"}]}};
+  var K='hd_short_';
+  function ld(k){try{return JSON.parse(localStorage.getItem(K+k)||'[]');}catch(e){return [];}}
+  function sv(k,a){try{localStorage.setItem(K+k,JSON.stringify(a));}catch(e){}}
+  var h='';
+  if(!SHORT_DATA[w]){
+    h='<a class="back" href="#/">← 最初の画面へ</a><h1>⚡ 短期集中コース</h1><div class="note">筆記試験が苦手でも、短い期間で、土台を作るコースです。毎日30分、日割りの順に進めるだけです。SPIの入門編を中心に、優先順位の高い単元から並べています。</div>';
+    ['1w','2w'].forEach(function(k){var p=SHORT_DATA[k],n=ld(k).length;
+      h+='<a class="panel" href="#/short/'+k+'" style="--pc:#e8801a;--pg:#c85f00;display:block;margin:12px 0"><div class="ic">'+(k==='1w'?'🚀':'📅')+'</div><div class="pn">'+esc(p.n)+'</div><div class="pf">'+esc(p.d)+'</div><div class="pb"><i style="width:'+Math.round(n*100/p.days.length)+'%"></i></div><div class="ps">'+n+' / '+p.days.length+'日 完了</div></a>';});
+    h+='<a class="btn ghost" href="short-print.html" target="_blank" rel="noopener">🖨️ 日割り表を印刷する（1枚）</a><div class="note" style="margin-top:12px">※ 出題される内容は、企業・年度・受検方式で変わります。志望企業の試験名を、先に確かめてください。</div>';
+    app.innerHTML=h;return;}
+  var p=SHORT_DATA[w],dn=ld(w);
+  h='<a class="back" href="#/short">← コースの選択へ</a><h1>'+esc(p.n)+'</h1><div class="note">'+esc(p.d)+'<br>終わった日は、「終わった」を押します。</div>';
+  h+='<div class="card"><b>'+dn.length+' / '+p.days.length+'日 完了</b></div>';
+  p.days.forEach(function(d,i){var fin=dn.indexOf(i)>=0;
+    h+='<div class="card" style="'+(fin?'opacity:.6;':'')+'"><b>'+(i+1)+'日目　'+esc(d.t)+(fin?'　✅':'')+'</b><br><span class="note">'+esc(d.p)+'</span>';
+    d.u.forEach(function(u){
+      if(u==='wrong'){var wn=wrongIds().length;h+='<a class="btn ghost" style="margin-top:8px" href="#/wrong">🔁 間違えた問題をやり直す（'+wn+'問）</a>';}
+      else if(u==='mock'){h+='<a class="btn o" style="margin-top:8px" href="#/mock">⏱ 力試し（模擬試験）</a>';}
+      else if(Q.units[u]){var st=unitStat(u);h+='<a class="btn ghost" style="margin-top:8px" href="#/u/'+u+'">'+esc(ulabel(u))+'（'+st.ok+'/'+st.total+'正解）</a>';}
+    });
+    h+='<button class="btn gray" data-d="'+i+'" style="margin-top:8px;font-size:14px;padding:10px">'+(fin?'もどす':'終わった')+'</button></div>';});
+  h+='<a class="btn ghost" href="short-print.html" target="_blank" rel="noopener">🖨️ 日割り表を印刷する（1枚）</a>';
+  app.innerHTML=h;
+  Array.prototype.forEach.call(app.querySelectorAll('button[data-d]'),function(b){b.onclick=function(){var i=+b.getAttribute('data-d'),a=ld(w),x=a.indexOf(i);if(x>=0)a.splice(x,1);else a.push(i);sv(w,a);shortPage(w);};});
 }
 function unitIntro(u){
   var st=unitStat(u),v=(CFG.videos||{})[u],ex=examOf[Q.units[u].x];theme(ex.k);
