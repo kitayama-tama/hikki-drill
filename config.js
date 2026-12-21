@@ -2,6 +2,7 @@
 // 動画のURLを、各回の "" の中に貼ります。空のままなら「準備中」と表示されます。
 window.DRILL_CONFIG = {
   version: '目次つきPDF印刷版 2026-11-29',
+  short: {v: "https://drive.google.com/file/d/16EiWrY64KQ12BsD3xS8xycHhyq9dBMpt/view?usp=drivesdk", s: "https://drive.google.com/file/d/1EyIHgjB8Wug1iE5re_rV1_5gWmGDMLQD/view?usp=drivesdk"},  // 短期集中コース 使い方（動画・スライド）
   videos: {
     "2": "https://drive.google.com/file/d/18hwydhunvMWxLfNZ6I_tPCoUtXhRrqyB/view?usp=drivesdk",  // SPI 入門編 第2回 割合・分数・％
     "3": "https://drive.google.com/file/d/1l5Lq91lImwUswyKohLf2kHvTsCe7FMzt/view?usp=drivesdk",  // SPI 入門編 第3回 損益算

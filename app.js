@@ -90,8 +90,11 @@ function shortPage(w){
   var h='';
   if(!SHORT_DATA[w]){
     h='<a class="back" href="#/">← 最初の画面へ</a><h1>⚡ 短期集中コース</h1><div class="note">筆記試験が苦手でも、短い期間で、土台を作るコースです。毎日30分、日割りの順に進めるだけです。SPIの入門編を中心に、優先順位の高い単元から並べています。</div>';
+    var sc=CFG.short||{};if(sc.v||sc.s){h+='<div class="card"><b>まず、使い方を見る</b><br><span class="note">コースの進め方を、動画とスライドで説明しています。</span>'+(sc.v?'<a class="btn ghost" style="margin-top:8px" href="'+esc(sc.v)+'" target="_blank" rel="noopener">▶ 使い方の動画を見る</a>':'')+(sc.s?'<a class="btn ghost" style="margin-top:8px" href="'+esc(sc.s)+'" target="_blank" rel="noopener">📄 使い方のスライド（PDF）を開く</a>':'')+'</div>';}
     ['1w','2w'].forEach(function(k){var p=SHORT_DATA[k],n=ld(k).length;
-      h+='<a class="panel" href="#/short/'+k+'" style="--pc:#e8801a;--pg:#c85f00;display:block;margin:12px 0"><div class="ic">'+(k==='1w'?'🚀':'📅')+'</div><div class="pn">'+esc(p.n)+'</div><div class="pf">'+esc(p.d)+'</div><div class="pb"><i style="width:'+Math.round(n*100/p.days.length)+'%"></i></div><div class="ps">'+n+' / '+p.days.length+'日 完了</div></a>';});
+      h+='<a class="panel" href="#/short/'+k+'" style="--pc:#c85f00;--pg:#fdebd6;display:block;margin:12px 0"><div class="ic">'+(k==='1w'?'🚀':'📅')+'</div><div class="pn">'+esc(p.n)+'</div><div class="pf">'+esc(p.d)+'</div><div class="pb"><i style="width:'+Math.round(n*100/p.days.length)+'%"></i></div><div class="ps">'+n+' / '+p.days.length+'日 完了</div></a>';});
+    h+='<h2>ロードマップ</h2><div class="note">全体の流れが、1枚で見られます。画像をタップすると、大きく見られます。</div>';
+    [['roadmap_simple.webp','簡易版','まず全体をつかむ'],['roadmap_detail.webp','詳細版','日割りまで、全部入り']].forEach(function(r){h+='<div class="card"><b>'+r[1]+'</b>　<span class="note">'+r[2]+'</span><a href="'+r[0]+'" target="_blank" rel="noopener"><img src="'+r[0]+'" alt="ロードマップ '+r[1]+'" loading="lazy" style="width:100%;border-radius:8px;margin-top:8px;border:1px solid #ddd"></a><a class="btn ghost" style="margin-top:8px" href="roadmap-print.html?i='+r[0]+'" target="_blank" rel="noopener">🖨️ 印刷する（A4横）</a></div>';});
     h+='<a class="btn ghost" href="short-print.html" target="_blank" rel="noopener">🖨️ 日割り表を印刷する（1枚）</a><div class="note" style="margin-top:12px">※ 出題される内容は、企業・年度・受検方式で変わります。志望企業の試験名を、先に確かめてください。</div>';
     app.innerHTML=h;return;}
   var p=SHORT_DATA[w],dn=ld(w);
