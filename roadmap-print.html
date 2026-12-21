@@ -1,0 +1,4 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ロードマップ（印刷）</title>
+<style>@page{size:A4 landscape;margin:8mm}body{margin:0;font-family:sans-serif;text-align:center}img{width:100%;max-width:100%;display:block;margin:0 auto}.bar{padding:10px}.bar button{font-size:16px;padding:8px 16px}@media print{.bar{display:none}}</style>
+<div class="bar"><button onclick="window.print()">🖨️ 印刷する（A4横）</button></div><img id="im" alt="ロードマップ">
+<script>(function(){var q=(location.search.match(/[?&]i=([^&]+)/)||[])[1]||'';var ok={'roadmap_simple.webp':1,'roadmap_detail.webp':1};if(!ok[q]){document.body.innerHTML='<p>画像が指定されていません。</p>';return;}var im=document.getElementById('im');im.onload=function(){setTimeout(function(){window.print();},300);};im.src=q;})();</script></html>
