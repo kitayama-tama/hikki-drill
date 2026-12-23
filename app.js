@@ -36,9 +36,9 @@ function tfix(){
     else if(a[i].classList.contains('btn')) a[i].textContent='短期集中コースへ';}
   var hh=location.hash.replace(/^#\/?/,'');
   var fb=document.getElementById('tkhome'),top=(hh===''||hh==='short'||hh==='home');
-  if(!fb){fb=document.createElement('a');fb.id='tkhome';fb.href='#/short';fb.textContent='🏠 最初の画面へ';
-    fb.style.cssText='position:fixed;right:12px;bottom:14px;z-index:50;background:#1f6f5f;color:#fff;padding:12px 16px;border-radius:26px;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.3)';
-    document.body.appendChild(fb);}
+  if(!fb){fb=document.createElement('a');fb.id='tkhome';fb.href='#/short';fb.textContent='🏠 最初の画面へ戻る';
+    fb.style.cssText='position:sticky;top:0;z-index:50;display:block;text-align:center;background:#e8590c;color:#fff;padding:14px 10px;font-weight:700;font-size:18px;text-decoration:none;box-shadow:0 2px 6px rgba(0,0,0,.3)';
+    var ap=document.getElementById('app');ap.parentNode.insertBefore(fb,ap);}
   fb.style.display=top?'none':'block';
   if(hh===''||hh==='short'||hh==='home'){var b=document.querySelector('#app a.back[href="#/short"]');if(b)b.remove();}
 }
