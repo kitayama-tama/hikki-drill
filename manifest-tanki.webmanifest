@@ -1,0 +1,26 @@
+{
+  "name": "筆記ドリル 短期集中",
+  "short_name": "短期集中",
+  "description": "就活の木 筆記試験対策のドリル（選択肢で解く）",
+  "start_url": "./tanki.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#1f5c3a",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

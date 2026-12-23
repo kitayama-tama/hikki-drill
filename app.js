@@ -26,10 +26,23 @@ function unitStat(u){var s=load();var a=qsOf(u),d=0,ok=0;a.forEach(function(q){v
 // ---- 画面 ----
 var session=null; // {ids:[], i:0, mode:'unit'|'wrong', unit, results:{}}
 function route(){
+  route0();
+  if(window.TANKI) tfix();
+}
+function tfix(){
+  var a=document.querySelectorAll('a[href="#/"]');
+  for(var i=0;i<a.length;i++){a[i].setAttribute('href','#/short');
+    if(a[i].classList.contains('back')) a[i].textContent='← 短期集中コースへ戻る';
+    else if(a[i].classList.contains('btn')) a[i].textContent='短期集中コースへ';}
+  var hh=location.hash.replace(/^#\/?/,'');
+  if(hh===''||hh==='short'||hh==='home'){var b=document.querySelector('#app a.back[href="#/short"]');if(b)b.remove();}
+}
+function route0(){
   clearT();
   var h=location.hash.replace(/^#\/?/,'').split('/');
   window.scrollTo(0,0);
   if(h[0]==='short') return shortPage(h[1]);
+  if(window.TANKI&&(h[0]===''||h[0]==='home')) return shortPage();
   if(h[0]==='mock') return mockHome();
   if(h[0]==='mockrun'&&session&&session.mode==='mock'&&!session.done) return mockQ();
   if(h[0]==='mockresult'&&session&&session.mode==='mock'&&session.done) return mockResult();
