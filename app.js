@@ -35,6 +35,11 @@ function tfix(){
     if(a[i].classList.contains('back')) a[i].textContent='← 短期集中コースへ戻る';
     else if(a[i].classList.contains('btn')) a[i].textContent='短期集中コースへ';}
   var hh=location.hash.replace(/^#\/?/,'');
+  var fb=document.getElementById('tkhome'),top=(hh===''||hh==='short'||hh==='home');
+  if(!fb){fb=document.createElement('a');fb.id='tkhome';fb.href='#/short';fb.textContent='🏠 最初の画面へ';
+    fb.style.cssText='position:fixed;right:12px;bottom:14px;z-index:50;background:#1f6f5f;color:#fff;padding:12px 16px;border-radius:26px;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.3)';
+    document.body.appendChild(fb);}
+  fb.style.display=top?'none':'block';
   if(hh===''||hh==='short'||hh==='home'){var b=document.querySelector('#app a.back[href="#/short"]');if(b)b.remove();}
 }
 function route0(){
