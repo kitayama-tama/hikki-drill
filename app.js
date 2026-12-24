@@ -25,9 +25,16 @@ function upgradeExp(root){var ps=[];Array.prototype.forEach.call((root||document
 function unitStat(u){var s=load();var a=qsOf(u),d=0,ok=0;a.forEach(function(q){var r=s.r[q.id];if(r){d++;if(r.ok)ok++;}});return {total:a.length,done:d,ok:ok};}
 // ---- 画面 ----
 var session=null; // {ids:[], i:0, mode:'unit'|'wrong', unit, results:{}}
+function sameTab(){
+  var sa=false;try{sa=window.navigator.standalone===true||(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches);}catch(e){}
+  if(sa)return;
+  var a=document.querySelectorAll('a[target="_blank"][href*=".pdf"],a[target="_blank"][href*="print.html"]');
+  for(var i=0;i<a.length;i++){a[i].removeAttribute('target');}
+}
 function route(){
   route0();
   if(window.TANKI) tfix();
+  sameTab();
 }
 function tfix(){
   var a=document.querySelectorAll('a[href="#/"]');
@@ -114,7 +121,11 @@ function shortPage(w){
     h+='<h2>ロードマップ</h2><div class="note">全体の流れが、1枚で見られます。画像をタップすると、大きく見られます。</div>';
     [['roadmap_simple.webp','簡易版','まず全体をつかむ'],['roadmap_detail.webp','詳細版','日割りまで、全部入り']].forEach(function(r){h+='<div class="card"><b>'+r[1]+'</b>　<span class="note">'+r[2]+'</span><a href="'+r[0]+'" target="_blank" rel="noopener"><img src="'+r[0]+'" alt="ロードマップ '+r[1]+'" loading="lazy" style="width:100%;border-radius:8px;margin-top:8px;border:1px solid #ddd"></a><a class="btn ghost" style="margin-top:8px" href="roadmap-print.html?i='+r[0]+'" target="_blank" rel="noopener">🖨️ 印刷する（A4横）</a></div>';});
     h+='<a class="btn" href="print/tanki_1w.pdf" target="_blank" rel="noopener">🖨️ 1週間コースの問題集を印刷（PDF）</a> <a class="btn" href="print/tanki_2w.pdf" target="_blank" rel="noopener">🖨️ 2週間コースの問題集を印刷（PDF）</a> <a class="btn ghost" href="print/tanki_qr_1w.pdf" target="_blank" rel="noopener">🖨️ 1週間コースのQR一覧を印刷</a> <a class="btn ghost" href="print/tanki_qr_2w.pdf" target="_blank" rel="noopener">🖨️ 2週間コースのQR一覧を印刷</a> <a class="btn ghost" href="short-print.html" target="_blank" rel="noopener">🖨️ 日割り表を印刷する（1枚）</a><div class="note" style="margin-top:12px">※ 出題される内容は、企業・年度・受検方式で変わります。志望企業の試験名を、先に確かめてください。</div>';
-    app.innerHTML=h;return;}
+    h+='<button class="btn gray" id="rsall" style="margin-top:18px;font-size:14px;padding:10px">すべてのコースを、はじめからやり直す（リセット）</button>';
+    app.innerHTML=h;
+    document.getElementById('rsall').onclick=function(){if(!confirm('1週間・2週間コースの「終わった」の印と、今までの問題の成績を、すべて消します。よろしいですか？'))return;
+      sv('1w',[]);sv('2w',[]);save({r:{}});shortPage();};
+    return;}
   var p=SHORT_DATA[w],dn=ld(w);
   h='<a class="back" href="#/short">← コースの選択へ</a><h1>'+esc(p.n)+'</h1><div class="note">'+esc(p.d)+'<br>終わった日は、「終わった」を押します。</div>';
   h+='<div class="card"><b>'+dn.length+' / '+p.days.length+'日 完了</b></div>';
@@ -127,7 +138,10 @@ function shortPage(w){
     });
     h+='<button class="btn gray" data-d="'+i+'" style="margin-top:8px;font-size:14px;padding:10px">'+(fin?'もどす':'終わった')+'</button></div>';});
   h+='<a class="btn" href="print/tanki_'+w+'.pdf" target="_blank" rel="noopener">🖨️ このコースの問題集を印刷（PDF）</a> <a class="btn ghost" href="print/tanki_qr_'+w+'.pdf" target="_blank" rel="noopener">🖨️ このコースのQR一覧を印刷</a> <a class="btn ghost" href="short-print.html" target="_blank" rel="noopener">🖨️ 日割り表を印刷する（1枚）</a>';
+  h+='<button class="btn gray" id="rs" style="margin-top:18px;font-size:14px;padding:10px">このコースを、はじめからやり直す（リセット）</button>';
   app.innerHTML=h;
+  document.getElementById('rs').onclick=function(){if(!confirm('「'+p.n+'」の、「終わった」の印と、このコースの問題の成績を、すべて消します。よろしいですか？'))return;
+    sv(w,[]);var s0=load();p.days.forEach(function(d){d.u.forEach(function(u){if(Q.units[u])qsOf(u).forEach(function(q){delete s0.r[q.id];});});});save(s0);shortPage(w);};
   Array.prototype.forEach.call(app.querySelectorAll('button[data-d]'),function(b){b.onclick=function(){var i=+b.getAttribute('data-d'),a=ld(w),x=a.indexOf(i);if(x>=0)a.splice(x,1);else a.push(i);sv(w,a);shortPage(w);};});
 }
 function unitIntro(u){
